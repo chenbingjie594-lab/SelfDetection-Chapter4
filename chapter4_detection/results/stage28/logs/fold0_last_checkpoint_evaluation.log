@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "model": "e0_ft",
+  "mode": "full",
+  "protocol": "all boxes in original 4096x1024 coordinates; conf=0.001; class-aware NMS IoU=0.7",
+  "weights": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage28/runs/e0_ft_fold0_seed42/weights/last.pt",
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "images_count": 46,
+  "mean_predictions_per_original": 3.391304347826087,
+  "mean_forward_seconds_per_original": 0.01797056428419993,
+  "mean_seconds_per_original": 0.01821672906921974,
+  "peak_gpu_memory_bytes": 334468096
+}
+{
+  "precision": 0.8599228533297743,
+  "recall": 0.8597106644952819,
+  "map50": 0.8279986151840991,
+  "map50_95": 0.37306593589977954,
+  "map75": 0.22126567246005102,
+  "per_class_map50_95": {
+    "0": 0.2589229346584536,
+    "1": 0.48720893714110547
+  },
+  "per_class": {
+    "0": {
+      "name": "Flash point",
+      "precision": 0.8351208392183015,
+      "recall": 0.7506713289905638,
+      "ap50": 0.6989444444444445,
+      "ap50_95": 0.2589229346584536
+    },
+    "1": {
+      "name": "Big black spots",
+      "precision": 0.8847248674412471,
+      "recall": 0.96875,
+      "ap50": 0.9570527859237538,
+      "ap50_95": 0.48720893714110547
+    }
+  },
+  "mean_seconds_per_original": 0.01821672906921974,
+  "parameters": null,
+  "gflops_per_tile_at_1024": null,
+  "peak_gpu_memory_bytes": 334468096
+}
+{
+  "schema_version": 1,
+  "model": "sr0",
+  "mode": "full",
+  "protocol": "all boxes in original 4096x1024 coordinates; conf=0.001; class-aware NMS IoU=0.7",
+  "weights": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage28/runs/sr0_fold0_seed42/weights/last.pt",
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "images_count": 46,
+  "mean_predictions_per_original": 5.195652173913044,
+  "mean_forward_seconds_per_original": 0.03978311017398601,
+  "mean_seconds_per_original": 0.040073256065269285,
+  "peak_gpu_memory_bytes": 1316389888
+}
+{
+  "precision": 0.8952416626118677,
+  "recall": 0.8420138888888888,
+  "map50": 0.7961508097165991,
+  "map50_95": 0.3579572322698251,
+  "map75": 0.25948519290864086,
+  "per_class_map50_95": {
+    "0": 0.2583671109156437,
+    "1": 0.45754735362400656
+  },
+  "per_class": {
+    "0": {
+      "name": "Flash point",
+      "precision": 0.8294180987253039,
+      "recall": 0.7777777777777778,
+      "ap50": 0.6777631578947367,
+      "ap50_95": 0.2583671109156437
+    },
+    "1": {
+      "name": "Big black spots",
+      "precision": 0.9610652264984314,
+      "recall": 0.90625,
+      "ap50": 0.9145384615384615,
+      "ap50_95": 0.45754735362400656
+    }
+  },
+  "mean_seconds_per_original": 0.040073256065269285,
+  "parameters": null,
+  "gflops_per_tile_at_1024": null,
+  "peak_gpu_memory_bytes": 1316389888
+}
+{
+  "schema_version": 1,
+  "model": "sr1",
+  "mode": "full",
+  "protocol": "all boxes in original 4096x1024 coordinates; conf=0.001; class-aware NMS IoU=0.7",
+  "weights": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage28/runs/sr1_fold0_seed42/weights/last.pt",
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "images_count": 46,
+  "mean_predictions_per_original": 3.760869565217391,
+  "mean_forward_seconds_per_original": 0.04587411145937791,
+  "mean_seconds_per_original": 0.04607092556366495,
+  "peak_gpu_memory_bytes": 1316389888
+}
+{
+  "precision": 0.8458181493018525,
+  "recall": 0.8049768518518519,
+  "map50": 0.7591241120928621,
+  "map50_95": 0.31950713178556905,
+  "map75": 0.21679981243568555,
+  "per_class_map50_95": {
+    "0": 0.21500202902077903,
+    "1": 0.42401223455035914
+  },
+  "per_class": {
+    "0": {
+      "name": "Flash point",
+      "precision": 0.724118268819212,
+      "recall": 0.7037037037037037,
+      "ap50": 0.5982482241857242,
+      "ap50_95": 0.21500202902077903
+    },
+    "1": {
+      "name": "Big black spots",
+      "precision": 0.967518029784493,
+      "recall": 0.90625,
+      "ap50": 0.92,
+      "ap50_95": 0.42401223455035914
+    }
+  },
+  "mean_seconds_per_original": 0.04607092556366495,
+  "parameters": null,
+  "gflops_per_tile_at_1024": null,
+  "peak_gpu_memory_bytes": 1316389888
+}
+{
+  "schema_version": 1,
+  "model": "set0",
+  "mode": "full",
+  "protocol": "all boxes in original 4096x1024 coordinates; conf=0.001; class-aware NMS IoU=0.7",
+  "weights": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage28/runs/set0_fold0_seed42/weights/last.pt",
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "images_count": 46,
+  "mean_predictions_per_original": 11.891304347826088,
+  "mean_forward_seconds_per_original": 0.018117913089277547,
+  "mean_seconds_per_original": 0.018393021066794576,
+  "peak_gpu_memory_bytes": 352205824
+}
+{
+  "precision": 0.8853044040878231,
+  "recall": 0.8477954582329204,
+  "map50": 0.8270426587301587,
+  "map50_95": 0.36944435072827453,
+  "map75": 0.26670617824851034,
+  "per_class_map50_95": {
+    "0": 0.2987189371980676,
+    "1": 0.44016976425848153
+  },
+  "per_class": {
+    "0": {
+      "name": "Flash point",
+      "precision": 0.8343789282602871,
+      "recall": 0.7777777777777778,
+      "ap50": 0.695126984126984,
+      "ap50_95": 0.2987189371980676
+    },
+    "1": {
+      "name": "Big black spots",
+      "precision": 0.9362298799153589,
+      "recall": 0.9178131386880629,
+      "ap50": 0.9589583333333334,
+      "ap50_95": 0.44016976425848153
+    }
+  },
+  "mean_seconds_per_original": 0.018393021066794576,
+  "parameters": null,
+  "gflops_per_tile_at_1024": null,
+  "peak_gpu_memory_bytes": 352205824
+}
+{
+  "schema_version": 1,
+  "model": "set1",
+  "mode": "full",
+  "protocol": "all boxes in original 4096x1024 coordinates; conf=0.001; class-aware NMS IoU=0.7",
+  "weights": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage28/runs/set1_fold0_seed42_retry1/weights/last.pt",
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "images_count": 46,
+  "mean_predictions_per_original": 4.065217391304348,
+  "mean_forward_seconds_per_original": 0.017002061113168526,
+  "mean_seconds_per_original": 0.017213720832090905,
+  "peak_gpu_memory_bytes": 334468096
+}
+{
+  "precision": 0.8888335955285274,
+  "recall": 0.8189977685321418,
+  "map50": 0.8344911465862831,
+  "map50_95": 0.38071069278227304,
+  "map75": 0.2598908005614441,
+  "per_class_map50_95": {
+    "0": 0.2731265279335856,
+    "1": 0.48829485763096037
+  },
+  "per_class": {
+    "0": {
+      "name": "Flash point",
+      "precision": 0.8127325010359117,
+      "recall": 0.7777777777777778,
+      "ap50": 0.7419654761904761,
+      "ap50_95": 0.2731265279335856
+    },
+    "1": {
+      "name": "Big black spots",
+      "precision": 0.9649346900211431,
+      "recall": 0.8602177592865058,
+      "ap50": 0.92701681698209,
+      "ap50_95": 0.48829485763096037
+    }
+  },
+  "mean_seconds_per_original": 0.017213720832090905,
+  "parameters": null,
+  "gflops_per_tile_at_1024": null,
+  "peak_gpu_memory_bytes": 334468096
+}
+{
+  "schema_version": 1,
+  "model": "set2",
+  "mode": "full",
+  "protocol": "all boxes in original 4096x1024 coordinates; conf=0.001; class-aware NMS IoU=0.7",
+  "weights": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage28/runs/set2_fold0_seed42/weights/last.pt",
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "images_count": 46,
+  "mean_predictions_per_original": 7.8478260869565215,
+  "mean_forward_seconds_per_original": 0.017902326668896105,
+  "mean_seconds_per_original": 0.0181420917405099,
+  "peak_gpu_memory_bytes": 352201216
+}
+{
+  "precision": 0.9148631569148833,
+  "recall": 0.8571997462054333,
+  "map50": 0.83079445832387,
+  "map50_95": 0.3661976405380295,
+  "map75": 0.23842536433309128,
+  "per_class_map50_95": {
+    "0": 0.28679669330421526,
+    "1": 0.4455985877718436
+  },
+  "per_class": {
+    "0": {
+      "name": "Flash point",
+      "precision": 0.8297263138297665,
+      "recall": 0.7777777777777778,
+      "ap50": 0.701453781512605,
+      "ap50_95": 0.28679669330421526
+    },
+    "1": {
+      "name": "Big black spots",
+      "precision": 1.0,
+      "recall": 0.9366217146330889,
+      "ap50": 0.9601351351351352,
+      "ap50_95": 0.4455985877718436
+    }
+  },
+  "mean_seconds_per_original": 0.0181420917405099,
+  "parameters": null,
+  "gflops_per_tile_at_1024": null,
+  "peak_gpu_memory_bytes": 352201216
+}

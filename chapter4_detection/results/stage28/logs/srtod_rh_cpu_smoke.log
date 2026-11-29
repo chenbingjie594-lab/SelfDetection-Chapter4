@@ -1,0 +1,20 @@
+RH epoch=1 image=1/4 name=blackinst_15.jpg loss=0.369600
+RH epoch=1 image=2/4 name=blackinst_18.jpg loss=0.366708
+RH epoch=1 image=3/4 name=blackinst_21.jpg loss=0.176954
+RH epoch=1 image=4/4 name=blackinst_22.jpg loss=0.341628
+RH epoch=2 image=1/4 name=blackinst_15.jpg loss=0.299950
+RH epoch=2 image=2/4 name=blackinst_18.jpg loss=0.206347
+RH epoch=2 image=3/4 name=blackinst_21.jpg loss=0.449256
+RH epoch=2 image=4/4 name=blackinst_22.jpg loss=0.220761
+{
+  "status": "CPU_MECHANISM_VALIDATION_NOT_FORMAL_FOLD0",
+  "epochs": 2,
+  "images": 4,
+  "imgsz": 512,
+  "official_formal_imgsz": 1536,
+  "final_loss": 0.22076137363910675,
+  "seconds": 35.71926498413086,
+  "checkpoint_sha256": "6304b52a15f8f605e32e68234a27f994ff6ba186d5b87c228b7b8067bb644637",
+  "e0_frozen": true,
+  "dgfe_enabled": false
+}

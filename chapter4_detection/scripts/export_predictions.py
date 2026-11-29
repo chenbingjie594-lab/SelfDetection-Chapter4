@@ -24,7 +24,9 @@ def synchronize(use_cuda: bool) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--weights", type=Path, required=True)
-    parser.add_argument("--images", type=Path, required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--images", type=Path)
+    source.add_argument("--images-list", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--model-name", required=True)
     parser.add_argument("--mode", choices=("full", "sliced"), required=True)
@@ -43,7 +45,9 @@ def main() -> int:
     use_cuda = str(args.device).lower() != "cpu" and torch.cuda.is_available()
     if use_cuda:
         torch.cuda.reset_peak_memory_stats()
-    paths = sorted(p for p in args.images.iterdir() if p.suffix.lower() in {".jpg", ".jpeg", ".png"})
+    paths = ([Path(line) for line in args.images_list.read_text().splitlines() if line.strip()]
+             if args.images_list else
+             sorted(p for p in args.images.iterdir() if p.suffix.lower() in {".jpg", ".jpeg", ".png"}))
     if not paths:
         raise RuntimeError(f"No images in {args.images}")
     warm = cv2.imread(str(paths[0]))

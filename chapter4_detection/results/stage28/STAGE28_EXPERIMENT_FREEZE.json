@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "a61095654611f0280bfdd719414d9d1ebe34af39",
+  "srtod_commit": "1c4d93b104450055ecbfed178e6ffbbf1aedc9f6",
+  "set_commit": "2ce6e65d0af61d4a8990cd6de0abe03ceecccad1",
+  "dataset": "Plastic_Bomo real-only",
+  "formal_imgsz": 1536,
+  "formal_fold": 0,
+  "seed": 42,
+  "adaptation_epochs": 10,
+  "adaptation_budget_note": "10 detector-update epochs shared by E0-FT, SR0, SR1, SET0, SET1 and SET2 after the Stage10 E0 checkpoint; RH pretraining is separate",
+  "gpu_available": true,
+  "gpu_selection": "physical GPU 0 via CUDA_VISIBLE_DEVICES=0",
+  "current_run_status": "Fold0 formal GPU experiments in progress",
+  "no_outer_holdout_early_stopping": true,
+  "cir_modified": false
+}
