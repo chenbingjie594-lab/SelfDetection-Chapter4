@@ -1,0 +1,20 @@
+{
+  "protocol": "stage29_three_fold_set_api_v1",
+  "method": "Z0",
+  "fold": 0,
+  "seed": 42,
+  "epochs": 10,
+  "imgsz": 1536,
+  "api_alpha": 0.0,
+  "auxiliary_loss_scale": 1.0,
+  "checkpoint_selection": "last.pt",
+  "outer_holdout_early_stopping": false,
+  "initialization": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage10/runs/e0_fold0_seed42/weights/last.pt",
+  "initialization_sha256": "1a971befc08ac4e629bbbffbe4255107b7bc5bd6747eb3ff1607c3d916e1afbd",
+  "data": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage10/cv_protocol/fold0/data.yaml",
+  "git_commit": "d392be43782cb3a2067c9ca7c9402b00cf4560af",
+  "torch": "2.5.1+cu124",
+  "ultralytics": "8.4.145",
+  "completed": true,
+  "checkpoint_sha256": "01f570192078c839880bcab54d78c9ec6dda87d6811e3f05cdadb7af0dd2c382"
+}

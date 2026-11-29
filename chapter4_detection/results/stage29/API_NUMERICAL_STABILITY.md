@@ -1,0 +1,3 @@
+# API numerical stability
+
+Stage28 attempt 1 overflowed while taking a half-precision global norm. The frozen correction casts gradients to FP32 before `vector_norm` and applies `nan_to_num` before normalization. It was applied uniformly to every A1 fold, not conditionally by result. All formal A1 jobs completed without NaN. In the three post-training real-batch audits, replacement counts were 0 for all 27 layer/loss combinations, so sanitization did not silently zero those audited gradients. This does not prove that no transient non-finite value occurred in every training batch; training-wide replacement telemetry was not present in the reused Fold0 run.

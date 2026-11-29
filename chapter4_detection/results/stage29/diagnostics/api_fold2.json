@@ -1,0 +1,150 @@
+{
+  "protocol": "real image, 1536 square letterbox, training mode, alpha=1, unscaled FP32 loss audit",
+  "image": "blackinst_14.jpg",
+  "instances": 3,
+  "loss_components": [
+    2.174335479736328,
+    1.4350805282592773,
+    1.3968610763549805
+  ],
+  "api": {
+    "layers": [
+      {
+        "level": "P3",
+        "branches": [
+          {
+            "elements": 4718592,
+            "nonfinite": 0,
+            "nonzero": 4718592,
+            "raw_norm": 0.08297640830278397,
+            "normalized_norm": 0.9999999403953552
+          },
+          {
+            "elements": 4718592,
+            "nonfinite": 0,
+            "nonzero": 4718592,
+            "raw_norm": 0.1231936514377594,
+            "normalized_norm": 0.9999999403953552
+          },
+          {
+            "elements": 4718592,
+            "nonfinite": 0,
+            "nonzero": 4718592,
+            "raw_norm": 0.00604013167321682,
+            "normalized_norm": 1.0
+          }
+        ],
+        "cosine": {
+          "box_cls": -0.016989972442388535,
+          "box_dfl": 0.5807530879974365,
+          "cls_dfl": 0.015403835102915764
+        },
+        "mean_direction_norm": 0.6797330975532532,
+        "perturbation_norm": 0.6797330975532532,
+        "feature_norm": 942.7178344726562,
+        "perturbation_feature_ratio": 0.0007210355834104121
+      },
+      {
+        "level": "P4",
+        "branches": [
+          {
+            "elements": 2359296,
+            "nonfinite": 0,
+            "nonzero": 2359296,
+            "raw_norm": 3.4562614018219433e-15,
+            "normalized_norm": 0.003444356843829155
+          },
+          {
+            "elements": 2359296,
+            "nonfinite": 0,
+            "nonzero": 2359296,
+            "raw_norm": 9.799036888580304e-07,
+            "normalized_norm": 0.9999988675117493
+          },
+          {
+            "elements": 2359296,
+            "nonfinite": 0,
+            "nonzero": 2359296,
+            "raw_norm": 1.0646059805474815e-14,
+            "normalized_norm": 0.010533914901316166
+          }
+        ],
+        "cosine": {
+          "box_cls": 0.002929894719272852,
+          "box_dfl": 0.9664289951324463,
+          "cls_dfl": -0.003654101863503456
+        },
+        "mean_direction_norm": 0.3333556652069092,
+        "perturbation_norm": 0.3333556652069092,
+        "feature_norm": 728.2517700195312,
+        "perturbation_feature_ratio": 0.00045774783939123154
+      },
+      {
+        "level": "P5",
+        "branches": [
+          {
+            "elements": 1179648,
+            "nonfinite": 0,
+            "nonzero": 0,
+            "raw_norm": 0.0,
+            "normalized_norm": 0.0
+          },
+          {
+            "elements": 1179648,
+            "nonfinite": 0,
+            "nonzero": 1179648,
+            "raw_norm": 5.886501526219945e-07,
+            "normalized_norm": 0.9999982714653015
+          },
+          {
+            "elements": 1179648,
+            "nonfinite": 0,
+            "nonzero": 0,
+            "raw_norm": 0.0,
+            "normalized_norm": 0.0
+          }
+        ],
+        "cosine": {
+          "box_cls": 0.0,
+          "box_dfl": 0.0,
+          "cls_dfl": 0.0
+        },
+        "mean_direction_norm": 0.33333277702331543,
+        "perturbation_norm": 0.33333277702331543,
+        "feature_norm": 707.180419921875,
+        "perturbation_feature_ratio": 0.0004713546368293464
+      }
+    ],
+    "primary": [
+      1.065508484840393,
+      0.6932021379470825,
+      0.6984682083129883
+    ],
+    "secondary": [
+      1.1088268756866455,
+      0.7418783903121948,
+      0.698392927646637
+    ],
+    "primary_secondary_max_abs": 0.048676252365112305
+  },
+  "backpropagation": {
+    "backbone": {
+      "parameter_tensors": 120,
+      "with_gradient": 120,
+      "nonzero_gradient": 120,
+      "gradient_l2": 36.008628845214844
+    },
+    "neck": {
+      "parameter_tensors": 69,
+      "with_gradient": 69,
+      "nonzero_gradient": 69,
+      "gradient_l2": 22.53133773803711
+    },
+    "detect": {
+      "parameter_tensors": 67,
+      "with_gradient": 66,
+      "nonzero_gradient": 58,
+      "gradient_l2": 53.51353454589844
+    }
+  }
+}

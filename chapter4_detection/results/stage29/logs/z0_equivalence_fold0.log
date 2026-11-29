@@ -1,0 +1,44 @@
+{
+  "protocol": "real image, 1536 square letterbox, training mode, Z0 identical-feature auxiliary path, unscaled FP32 loss audit",
+  "image": "blackinst_15.jpg",
+  "instances": 2,
+  "loss_components": [
+    2.7220051288604736,
+    1.1008496284484863,
+    1.3490134477615356
+  ],
+  "api": {
+    "layers": [],
+    "primary": [
+      1.3610025644302368,
+      0.5504248142242432,
+      0.6745067238807678
+    ],
+    "secondary": [
+      1.3610025644302368,
+      0.5504248142242432,
+      0.6745067238807678
+    ],
+    "primary_secondary_max_abs": 0.0
+  },
+  "backpropagation": {
+    "backbone": {
+      "parameter_tensors": 120,
+      "with_gradient": 120,
+      "nonzero_gradient": 120,
+      "gradient_l2": 57.0330810546875
+    },
+    "neck": {
+      "parameter_tensors": 69,
+      "with_gradient": 69,
+      "nonzero_gradient": 69,
+      "gradient_l2": 25.64612579345703
+    },
+    "detect": {
+      "parameter_tensors": 67,
+      "with_gradient": 66,
+      "nonzero_gradient": 58,
+      "gradient_l2": 92.84307861328125
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model": "STAGE29_B0_FOLD1",
+  "mode": "full",
+  "protocol": "all boxes in original 4096x1024 coordinates; conf=0.001; class-aware NMS IoU=0.7",
+  "weights": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage29/runs/b0_fold1_seed42/weights/last.pt",
+  "conf": 0.001,
+  "nms_iou": 0.7,
+  "images_count": 46,
+  "mean_predictions_per_original": 4.217391304347826,
+  "mean_forward_seconds_per_original": 0.016327922801871824,
+  "mean_seconds_per_original": 0.016505394651018003,
+  "peak_gpu_memory_bytes": 334468096
+}

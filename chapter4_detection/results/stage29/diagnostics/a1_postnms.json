@@ -1,0 +1,230 @@
+{
+  "protocol": {
+    "scope": "merged OOF post-NMS",
+    "iou_match": 0.5,
+    "background_definition": "any-class IoU<0.10",
+    "limitation": "does not identify exact pre-NMS suppression; pre-NMS A/B/C/E comparison remains pending"
+  },
+  "images": 138,
+  "gt": 174,
+  "conf025": {
+    "confidence": 0.25,
+    "recall": 0.8908045977011494,
+    "recall_class": {
+      "1": 0.9139784946236559,
+      "0": 0.8641975308641975
+    },
+    "counts": {
+      "duplicate_prediction": 16,
+      "class_confusion": 5,
+      "stage24_legacy_sameclass_iou_lt010": 14,
+      "background_style_prediction": 9,
+      "same_class_localization_error": 17
+    },
+    "background_fppi": 0.06521739130434782,
+    "matched": 155
+  },
+  "recall_at_fppi_le_0_1": 0.9022988505747126,
+  "froc": [
+    {
+      "confidence": 0.001,
+      "recall": 0.9540229885057471,
+      "recall_class": {
+        "1": 0.978494623655914,
+        "0": 0.9259259259259259
+      },
+      "counts": {
+        "duplicate_prediction": 161,
+        "class_confusion": 14,
+        "stage24_legacy_sameclass_iou_lt010": 244,
+        "same_class_localization_error": 151,
+        "background_style_prediction": 228,
+        "unconfirmed_overlap_candidate": 2
+      },
+      "background_fppi": 1.6521739130434783,
+      "matched": 166
+    },
+    {
+      "confidence": 0.005,
+      "recall": 0.9482758620689655,
+      "recall_class": {
+        "1": 0.967741935483871,
+        "0": 0.9259259259259259
+      },
+      "counts": {
+        "duplicate_prediction": 136,
+        "class_confusion": 11,
+        "stage24_legacy_sameclass_iou_lt010": 126,
+        "same_class_localization_error": 96,
+        "background_style_prediction": 115
+      },
+      "background_fppi": 0.8333333333333334,
+      "matched": 165
+    },
+    {
+      "confidence": 0.01,
+      "recall": 0.9367816091954023,
+      "recall_class": {
+        "1": 0.967741935483871,
+        "0": 0.9012345679012346
+      },
+      "counts": {
+        "duplicate_prediction": 126,
+        "class_confusion": 10,
+        "stage24_legacy_sameclass_iou_lt010": 97,
+        "same_class_localization_error": 81,
+        "background_style_prediction": 87
+      },
+      "background_fppi": 0.6304347826086957,
+      "matched": 163
+    },
+    {
+      "confidence": 0.025,
+      "recall": 0.9367816091954023,
+      "recall_class": {
+        "1": 0.967741935483871,
+        "0": 0.9012345679012346
+      },
+      "counts": {
+        "duplicate_prediction": 103,
+        "class_confusion": 9,
+        "stage24_legacy_sameclass_iou_lt010": 70,
+        "same_class_localization_error": 55,
+        "background_style_prediction": 61
+      },
+      "background_fppi": 0.4420289855072464,
+      "matched": 163
+    },
+    {
+      "confidence": 0.05,
+      "recall": 0.9310344827586207,
+      "recall_class": {
+        "1": 0.967741935483871,
+        "0": 0.8888888888888888
+      },
+      "counts": {
+        "duplicate_prediction": 83,
+        "class_confusion": 9,
+        "stage24_legacy_sameclass_iou_lt010": 50,
+        "same_class_localization_error": 41,
+        "background_style_prediction": 41
+      },
+      "background_fppi": 0.2971014492753623,
+      "matched": 162
+    },
+    {
+      "confidence": 0.1,
+      "recall": 0.9195402298850575,
+      "recall_class": {
+        "1": 0.946236559139785,
+        "0": 0.8888888888888888
+      },
+      "counts": {
+        "duplicate_prediction": 50,
+        "class_confusion": 6,
+        "stage24_legacy_sameclass_iou_lt010": 32,
+        "same_class_localization_error": 32,
+        "background_style_prediction": 26
+      },
+      "background_fppi": 0.18840579710144928,
+      "matched": 160
+    },
+    {
+      "confidence": 0.15,
+      "recall": 0.9022988505747126,
+      "recall_class": {
+        "1": 0.9354838709677419,
+        "0": 0.8641975308641975
+      },
+      "counts": {
+        "duplicate_prediction": 34,
+        "class_confusion": 5,
+        "stage24_legacy_sameclass_iou_lt010": 22,
+        "same_class_localization_error": 27,
+        "background_style_prediction": 17
+      },
+      "background_fppi": 0.12318840579710146,
+      "matched": 157
+    },
+    {
+      "confidence": 0.2,
+      "recall": 0.9022988505747126,
+      "recall_class": {
+        "1": 0.9354838709677419,
+        "0": 0.8641975308641975
+      },
+      "counts": {
+        "duplicate_prediction": 23,
+        "class_confusion": 5,
+        "stage24_legacy_sameclass_iou_lt010": 17,
+        "background_style_prediction": 12,
+        "same_class_localization_error": 20
+      },
+      "background_fppi": 0.08695652173913043,
+      "matched": 157
+    },
+    {
+      "confidence": 0.25,
+      "recall": 0.8908045977011494,
+      "recall_class": {
+        "1": 0.9139784946236559,
+        "0": 0.8641975308641975
+      },
+      "counts": {
+        "duplicate_prediction": 16,
+        "class_confusion": 5,
+        "stage24_legacy_sameclass_iou_lt010": 14,
+        "background_style_prediction": 9,
+        "same_class_localization_error": 17
+      },
+      "background_fppi": 0.06521739130434782,
+      "matched": 155
+    },
+    {
+      "confidence": 0.4,
+      "recall": 0.8333333333333334,
+      "recall_class": {
+        "1": 0.8387096774193549,
+        "0": 0.8271604938271605
+      },
+      "counts": {
+        "same_class_localization_error": 9,
+        "background_style_prediction": 3,
+        "stage24_legacy_sameclass_iou_lt010": 5,
+        "duplicate_prediction": 1,
+        "class_confusion": 2
+      },
+      "background_fppi": 0.021739130434782608,
+      "matched": 145
+    },
+    {
+      "confidence": 0.5,
+      "recall": 0.6149425287356322,
+      "recall_class": {
+        "1": 0.6881720430107527,
+        "0": 0.5308641975308642
+      },
+      "counts": {
+        "same_class_localization_error": 8,
+        "class_confusion": 1,
+        "stage24_legacy_sameclass_iou_lt010": 2,
+        "background_style_prediction": 1
+      },
+      "background_fppi": 0.007246376811594203,
+      "matched": 107
+    },
+    {
+      "confidence": 0.75,
+      "recall": 0.05747126436781609,
+      "recall_class": {
+        "1": 0.053763440860215055,
+        "0": 0.06172839506172839
+      },
+      "counts": {
+        "same_class_localization_error": 1
+      },
+      "background_fppi": 0.0,
+      "matched": 10
+    }
+  ]
+}

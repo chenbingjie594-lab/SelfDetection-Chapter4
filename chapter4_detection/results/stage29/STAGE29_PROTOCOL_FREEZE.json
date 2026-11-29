@@ -1,0 +1,15 @@
+{
+  "protocol": "stage29_three_fold_set_api_v1",
+  "seed": 42,
+  "folds": 3,
+  "train_images_per_fold": 92,
+  "holdout_images_per_fold": 46,
+  "imgsz": 1536,
+  "epochs": 10,
+  "checkpoint": "last.pt",
+  "initialization": "Stage10 fold-specific E0 last.pt",
+  "models": {"B0": "ordinary continuation", "Z0": "two real loss paths, zero perturbation", "A1": "two loss paths, API alpha=1"},
+  "inference": {"confidence": 0.001, "class_aware_nms_iou": 0.7, "max_det": 300},
+  "bootstrap": {"unit": "source_group", "repeats": 5000, "seed": 20261129},
+  "development_evidence_only": true
+}
