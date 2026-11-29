@@ -1,0 +1,39 @@
+{
+  "source": "chapter4_detection/results/stage30/diagnostics/equivalence_fold0.json",
+  "rule": "GradScaler.unscale_ then clip_grad_norm_(max_norm=10) then scaler.step",
+  "models": {
+    "B0": {
+      "pre_clip_norm": 58.1771240234375,
+      "post_clip_norm": 10.000000953674316,
+      "clip_coefficient": 0.171888865184922,
+      "triggered": true,
+      "delta_norm": 4.066305637359619,
+      "rho": 0.022218307480216026
+    },
+    "C1": {
+      "pre_clip_norm": 58.1771240234375,
+      "post_clip_norm": 10.000000953674316,
+      "clip_coefficient": 0.171888865184922,
+      "triggered": true,
+      "delta_norm": 4.066305637359619,
+      "rho": 0.022218307480216026
+    },
+    "Z1": {
+      "pre_clip_norm": 116.315673828125,
+      "post_clip_norm": 10.0,
+      "clip_coefficient": 0.08597293541714475,
+      "triggered": true,
+      "delta_norm": 4.070512294769287,
+      "rho": 0.022241292521357536
+    },
+    "Z0": {
+      "pre_clip_norm": 116.31420135498047,
+      "post_clip_norm": 10.000000953674316,
+      "clip_coefficient": 0.08597402378671609,
+      "triggered": true,
+      "delta_norm": 4.059347152709961,
+      "rho": 0.022180287167429924
+    }
+  },
+  "conclusion": "Scaling changes clip entry, but uniform norm clipping makes Z1 and Z0 identical; AdamW first-step update is nearly scale invariant. Training-wide trigger rates require instrumented retraining and are not inferred."
+}

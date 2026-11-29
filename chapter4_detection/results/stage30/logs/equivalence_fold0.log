@@ -1,0 +1,147 @@
+{
+  "protocol": "real E0 batch; CUDA AMP forward; unscaled gradients; max_norm=10; fresh AdamW one step",
+  "image": "blackinst_15.jpg",
+  "instances": 2,
+  "loss_components": {
+    "B0": [
+      0.9758288860321045,
+      0.4647979438304901,
+      0.6526757478713989
+    ],
+    "C1": [
+      0.9758288860321045,
+      0.4647979438304901,
+      0.6526757478713989
+    ],
+    "Z1": [
+      1.951657772064209,
+      0.9295958876609802,
+      1.3053514957427979
+    ],
+    "Z0": [
+      1.951657772064209,
+      0.9295958876609802,
+      1.3053514957427979
+    ]
+  },
+  "loss_totals": {
+    "B0": 2.0933024883270264,
+    "C1": 2.0933024883270264,
+    "Z1": 4.186604976654053,
+    "Z0": 4.186604976654053
+  },
+  "gradient_comparisons": {
+    "C1-B0": {
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "cosine": 1.0,
+      "a_norm": 58.1771240234375,
+      "b_norm": 58.1771240234375,
+      "nonfinite_a": 0,
+      "nonfinite_b": 0
+    },
+    "Z0-Z1": {
+      "max_absolute_error": 0.0325927734375,
+      "max_relative_error": 2.0,
+      "cosine": 0.9999977946281433,
+      "a_norm": 116.31420135498047,
+      "b_norm": 116.315673828125,
+      "nonfinite_a": 0,
+      "nonfinite_b": 0
+    },
+    "Z1-2C1": {
+      "max_absolute_error": 0.123046875,
+      "max_relative_error": 2.0,
+      "cosine": 0.9999405145645142,
+      "a_norm": 116.315673828125,
+      "b_norm": 116.354248046875,
+      "nonfinite_a": 0,
+      "nonfinite_b": 0
+    }
+  },
+  "optimizer": {
+    "class": "AdamW",
+    "lr": 0.001667,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "group_counts": [
+      87,
+      81,
+      87
+    ],
+    "weight_decay": [
+      0.0005,
+      0,
+      0
+    ],
+    "amp_initial_scale": 65536.0,
+    "unscale_precedes_clipping": true,
+    "max_norm": 10.0
+  },
+  "updates": {
+    "B0": {
+      "pre_clip_norm": 58.1771240234375,
+      "clip_returned_norm": 58.177120208740234,
+      "post_clip_norm": 10.000000953674316,
+      "clip_coefficient": 0.171888865184922,
+      "delta_norm": 4.066305637359619,
+      "rho": 0.022218307480216026
+    },
+    "C1": {
+      "pre_clip_norm": 58.1771240234375,
+      "clip_returned_norm": 58.177120208740234,
+      "post_clip_norm": 10.000000953674316,
+      "clip_coefficient": 0.171888865184922,
+      "delta_norm": 4.066305637359619,
+      "rho": 0.022218307480216026
+    },
+    "Z1": {
+      "pre_clip_norm": 116.315673828125,
+      "clip_returned_norm": 116.315673828125,
+      "post_clip_norm": 10.0,
+      "clip_coefficient": 0.08597293541714475,
+      "delta_norm": 4.070512294769287,
+      "rho": 0.022241292521357536
+    },
+    "Z0": {
+      "pre_clip_norm": 116.31420135498047,
+      "clip_returned_norm": 116.31420135498047,
+      "post_clip_norm": 10.000000953674316,
+      "clip_coefficient": 0.08597402378671609,
+      "delta_norm": 4.059347152709961,
+      "rho": 0.022180287167429924
+    }
+  },
+  "update_comparisons": {
+    "C1-B0": {
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "cosine": 0.9999998807907104,
+      "a_norm": 4.066305637359619,
+      "b_norm": 4.066305637359619,
+      "nonfinite_a": 0,
+      "nonfinite_b": 0
+    },
+    "Z0-Z1": {
+      "max_absolute_error": 0.003333916887640953,
+      "max_relative_error": 2.0,
+      "cosine": 0.964745283126831,
+      "a_norm": 4.059347152709961,
+      "b_norm": 4.070512294769287,
+      "nonfinite_a": 0,
+      "nonfinite_b": 0
+    },
+    "Z1-C1": {
+      "max_absolute_error": 0.0033339932560920715,
+      "max_relative_error": 2.0,
+      "cosine": 0.7725449800491333,
+      "a_norm": 4.070512294769287,
+      "b_norm": 4.066305637359619,
+      "nonfinite_a": 0,
+      "nonfinite_b": 0
+    }
+  }
+}

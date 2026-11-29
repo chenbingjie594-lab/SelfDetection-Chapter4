@@ -66,8 +66,9 @@ def batch_foreground_mask(batch, image):
 
 class SETDetectionModel(DetectionModel):
     """Training-only HBS/API auxiliary path; ordinary YOLO inference is unchanged."""
-    def __init__(self,cfg='yolo11s.yaml',ch=3,nc=None,verbose=True,use_hbs=False,use_api=False,reg_factor=1.0,scale=1.0,audit_sink=None):
-        super().__init__(cfg,ch=ch,nc=nc,verbose=verbose);self._set_cfg=(bool(use_hbs),bool(use_api),float(reg_factor),float(scale));self.set_audit_sink=audit_sink
+    def __init__(self,cfg='yolo11s.yaml',ch=3,nc=None,verbose=True,use_hbs=False,use_api=False,reg_factor=1.0,scale=1.0,audit_sink=None,loss_mode='dual'):
+        if loss_mode not in {'single','scaled','dual'}:raise ValueError(loss_mode)
+        super().__init__(cfg,ch=ch,nc=nc,verbose=verbose);self._set_cfg=(bool(use_hbs),bool(use_api),float(reg_factor),float(scale));self.set_audit_sink=audit_sink;self.set_loss_mode=loss_mode
     def install_set(self):
         use_hbs,use_api,reg_factor,scale=self._set_cfg;channels=(128,256,512);strides=(8,16,32)
         self.set_denoisers=nn.ModuleList([DNResBlock(c,kernel_for_stride(s)) for c,s in zip(channels,strides)]) if use_hbs else nn.ModuleList()
@@ -80,6 +81,10 @@ class SETDetectionModel(DetectionModel):
         if not self.training:return self.criterion(preds,batch)
         parsed=self.criterion.parse_output(preds)
         _,primary,_=self.criterion.get_assigned_targets_and_loss(parsed,batch)
+        if self.set_loss_mode in {'single','scaled'}:
+            factor=1.0 if self.set_loss_mode=='single' else 2.0;combined=primary*factor
+            if self.set_audit_sink is not None:self.set_audit_sink({'layers':[],'primary':[float(x.detach()) for x in primary],'secondary':None,'factor':factor})
+            return combined*parsed['boxes'].shape[0],dict(zip(self.criterion.loss_names,combined.detach()))
         feats=parsed['feats'];mask=batch_foreground_mask(batch,batch['img']);aux=[]
         layer_stats=[]
         for i,feat in enumerate(feats):
@@ -101,8 +106,8 @@ class SETDetectionModel(DetectionModel):
 
 
 class SETTrainer(DetectionTrainer):
-    use_hbs=False;use_api=False;reg_factor=1.0;aux_scale=1.0
+    use_hbs=False;use_api=False;reg_factor=1.0;aux_scale=1.0;loss_mode='dual'
     def get_model(self,cfg=None,weights=None,verbose=True):
-        model=self.set_model_names_for_load(SETDetectionModel(cfg,nc=self.data['nc'],ch=self.data['channels'],verbose=verbose,use_hbs=self.use_hbs,use_api=self.use_api,reg_factor=self.reg_factor,scale=self.aux_scale))
+        model=self.set_model_names_for_load(SETDetectionModel(cfg,nc=self.data['nc'],ch=self.data['channels'],verbose=verbose,use_hbs=self.use_hbs,use_api=self.use_api,reg_factor=self.reg_factor,scale=self.aux_scale,loss_mode=self.loss_mode))
         if weights:model.load(weights)
         model.install_set();return model
