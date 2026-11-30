@@ -1,0 +1,12 @@
+{
+  "base_commit": "3f7722284b8f14924c8ac23e34a92c1663a56f99",
+  "dataset": "Stage10 source-group Fold0, real-only",
+  "seed": 42,
+  "imgsz": 1536,
+  "batch": 1,
+  "epochs_formal": 10,
+  "checkpoint_selection": "epoch-10 last.pt",
+  "export": {"conf": 0.001, "class_aware_nms_iou": 0.7, "coordinate_system": "original image"},
+  "methods": {"E1": "one Detect forward, 2x loss", "E2": "two Detect forwards, summed loss", "E3": "E2 gradients with second Detect BN update restored", "E4": "E1 gradients plus no-grad second Detect forward"},
+  "decision_rule": "Do not run folds 1/2 if E3 stays with E2 and E4 stays with E1."
+}

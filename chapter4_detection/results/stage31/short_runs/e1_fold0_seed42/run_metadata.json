@@ -1,0 +1,18 @@
+{
+  "protocol": "stage31_bn_control_v1",
+  "method": "E1",
+  "mode": "e1_scaled",
+  "fold": 0,
+  "seed": 42,
+  "epochs": 1,
+  "imgsz": 1536,
+  "initialization": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage10/runs/e0_fold0_seed42/weights/last.pt",
+  "initialization_sha256": "1a971befc08ac4e629bbbffbe4255107b7bc5bd6747eb3ff1607c3d916e1afbd",
+  "checkpoint_selection": "last.pt",
+  "git_commit": "3f7722284b8f14924c8ac23e34a92c1663a56f99",
+  "torch": "2.5.1+cu124",
+  "ultralytics": "8.4.145",
+  "completed": true,
+  "checkpoint_sha256": "72c7219e0767c9cfd9af15c6c7cc4e7cbe173b20f07907f043c7363dee02058d",
+  "optimizer_steps": 1
+}

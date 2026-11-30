@@ -1,0 +1,11 @@
+[
+  {
+    "optimizer_step": 1,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 65536.0,
+    "grad_scaler_after": 32768.0
+  }
+]

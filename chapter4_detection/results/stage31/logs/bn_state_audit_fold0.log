@@ -1,0 +1,50 @@
+Transferred 499/499 items from pretrained weights
+{
+  "detect_bn_count": 18,
+  "amp_gradients": {
+    "E2-E3": {
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "cosine": 1.0000675916671753,
+      "a_norm": 116.31027221679688,
+      "b_norm": 116.31027221679688
+    },
+    "E1-E4": {
+      "max_absolute_error": 0.0,
+      "max_relative_error": 0.0,
+      "cosine": 1.0000673532485962,
+      "a_norm": 116.31175231933594,
+      "b_norm": 116.31175231933594
+    },
+    "E2-E1": {
+      "max_absolute_error": 0.0325927734375,
+      "max_relative_error": 2.0,
+      "cosine": 1.0000652074813843,
+      "a_norm": 116.31027221679688,
+      "b_norm": 116.31175231933594
+    }
+  },
+  "fp32_gradients": {
+    "E2-E3": {
+      "max_absolute_error": 4.5299530029296875e-06,
+      "max_relative_error": 0.009973299689590931,
+      "cosine": 1.0000702142715454,
+      "a_norm": 111.00467681884766,
+      "b_norm": 111.00467681884766
+    },
+    "E1-E4": {
+      "max_absolute_error": 4.0531158447265625e-06,
+      "max_relative_error": 0.0013325404142960906,
+      "cosine": 1.0000702142715454,
+      "a_norm": 111.00482177734375,
+      "b_norm": 111.00481414794922
+    },
+    "E2-E1": {
+      "max_absolute_error": 0.000511854887008667,
+      "max_relative_error": 1.9955947399139404,
+      "cosine": 1.0000700950622559,
+      "a_norm": 111.00467681884766,
+      "b_norm": 111.00482177734375
+    }
+  }
+}

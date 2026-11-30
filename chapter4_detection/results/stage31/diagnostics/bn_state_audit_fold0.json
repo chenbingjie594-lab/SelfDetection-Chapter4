@@ -1,0 +1,1887 @@
+{
+  "image": "blackinst_15.jpg",
+  "instances": 2,
+  "detect_bn_count": 18,
+  "bn_inventory": [
+    {
+      "name": "model.23.cv2.0.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv2.0.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv2.1.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv2.1.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv2.2.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv2.2.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.0.0.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.0.0.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.0.1.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.0.1.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.1.0.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.1.0.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.1.1.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.1.1.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.2.0.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.2.0.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.2.1.0.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    },
+    {
+      "name": "model.23.cv3.2.1.1.bn",
+      "type": "BatchNorm2d",
+      "momentum": 0.03,
+      "track_running_stats": true,
+      "training": true
+    }
+  ],
+  "amp": {
+    "methods": {
+      "E1": {
+        "loss_items": {
+          "box_loss": 1.951657772064209,
+          "cls_loss": 0.9295958876609802,
+          "dfl_loss": 1.3053514957427979
+        },
+        "loss_total": 4.186604976654053,
+        "gradient_norm": 116.315673828125,
+        "post_clip_norm": 10.0,
+        "clip_coefficient": 0.08597293541714475,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0015255266334861517,
+            "running_var_l2": 0.0037677923683077097
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0013670832850039005,
+            "running_var_l2": 0.00693909078836441
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0017677007708698511,
+            "running_var_l2": 0.009428177028894424
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0011434941552579403,
+            "running_var_l2": 0.006200768984854221
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.011965803802013397,
+            "running_var_l2": 0.04043668136000633
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00123477797023952,
+            "running_var_l2": 0.0010253909276798368
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 8.719083416508511e-05,
+            "running_var_l2": 2.8944845325895585e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00012545844947453588,
+            "running_var_l2": 0.00020597124239429832
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00013325168401934206,
+            "running_var_l2": 0.0001312562235398218
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0006786772864870727,
+            "running_var_l2": 0.0012154877185821533
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0002114274975610897,
+            "running_var_l2": 7.790077506797388e-05
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0002901069528888911,
+            "running_var_l2": 0.0010749679058790207
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0001002265271381475,
+            "running_var_l2": 8.880945824785158e-05
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00016828424122650176,
+            "running_var_l2": 0.0009462970192544162
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00040340388659387827,
+            "running_var_l2": 0.00012397048703860492
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0004131729365326464,
+            "running_var_l2": 0.0023038238286972046
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00010712958464864641,
+            "running_var_l2": 7.729980279691517e-05
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00019510039419401437,
+            "running_var_l2": 0.00036145118065178394
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 1.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      },
+      "E2": {
+        "loss_items": {
+          "box_loss": 1.951657772064209,
+          "cls_loss": 0.9295958876609802,
+          "dfl_loss": 1.3053514957427979
+        },
+        "loss_total": 4.186604976654053,
+        "gradient_norm": 116.31420135498047,
+        "post_clip_norm": 10.000000953674316,
+        "clip_coefficient": 0.08597402378671609,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0030052545480430126,
+            "running_var_l2": 0.0074226027354598045
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.002693118527531624,
+            "running_var_l2": 0.01366993598639965
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.003482379950582981,
+            "running_var_l2": 0.0185735821723938
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0022526690736413,
+            "running_var_l2": 0.012215536087751389
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.023572662845253944,
+            "running_var_l2": 0.07966011762619019
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.002432527020573616,
+            "running_var_l2": 0.00202003656886518
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00017176559776999056,
+            "running_var_l2": 5.7021283282665536e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00024714655592106283,
+            "running_var_l2": 0.0004057633050251752
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0002625063352752477,
+            "running_var_l2": 0.0002585746697150171
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0013369893422350287,
+            "running_var_l2": 0.0023945102002471685
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00041651242645457387,
+            "running_var_l2": 0.0001534645853098482
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0005715042934753001,
+            "running_var_l2": 0.0021176899317651987
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00019744783639907837,
+            "running_var_l2": 0.00017495450447313488
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0003315190551802516,
+            "running_var_l2": 0.0018642072100192308
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0007947057019919157,
+            "running_var_l2": 0.00024422217393293977
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0008139554411172867,
+            "running_var_l2": 0.004538524895906448
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00021104438928887248,
+            "running_var_l2": 0.00015228120901156217
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0003843581071123481,
+            "running_var_l2": 0.0007120587979443371
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 2.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      },
+      "E3": {
+        "loss_items": {
+          "box_loss": 1.951657772064209,
+          "cls_loss": 0.9295958876609802,
+          "dfl_loss": 1.3053514957427979
+        },
+        "loss_total": 4.186604976654053,
+        "gradient_norm": 116.31420135498047,
+        "post_clip_norm": 10.000000953674316,
+        "clip_coefficient": 0.08597402378671609,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0015255266334861517,
+            "running_var_l2": 0.0037677923683077097
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0013670832850039005,
+            "running_var_l2": 0.00693909078836441
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0017677007708698511,
+            "running_var_l2": 0.009428177028894424
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0011434941552579403,
+            "running_var_l2": 0.006200768984854221
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.011965803802013397,
+            "running_var_l2": 0.04043668136000633
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00123477797023952,
+            "running_var_l2": 0.0010253909276798368
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 8.719083416508511e-05,
+            "running_var_l2": 2.8944845325895585e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00012545844947453588,
+            "running_var_l2": 0.00020597124239429832
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00013325168401934206,
+            "running_var_l2": 0.0001312562235398218
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0006786772864870727,
+            "running_var_l2": 0.0012154877185821533
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0002114274975610897,
+            "running_var_l2": 7.790077506797388e-05
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0002901069528888911,
+            "running_var_l2": 0.0010749679058790207
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0001002265271381475,
+            "running_var_l2": 8.880945824785158e-05
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00016828424122650176,
+            "running_var_l2": 0.0009462970192544162
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00040340388659387827,
+            "running_var_l2": 0.00012397048703860492
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0004131729365326464,
+            "running_var_l2": 0.0023038238286972046
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00010712958464864641,
+            "running_var_l2": 7.729980279691517e-05
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00019510039419401437,
+            "running_var_l2": 0.00036145118065178394
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 1.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      },
+      "E4": {
+        "loss_items": {
+          "box_loss": 1.951657772064209,
+          "cls_loss": 0.9295958876609802,
+          "dfl_loss": 1.3053514957427979
+        },
+        "loss_total": 4.186604976654053,
+        "gradient_norm": 116.315673828125,
+        "post_clip_norm": 10.0,
+        "clip_coefficient": 0.08597293541714475,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0030052545480430126,
+            "running_var_l2": 0.0074226027354598045
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.002693118527531624,
+            "running_var_l2": 0.01366993598639965
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.003482379950582981,
+            "running_var_l2": 0.0185735821723938
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0022526690736413,
+            "running_var_l2": 0.012215536087751389
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.023572662845253944,
+            "running_var_l2": 0.07966011762619019
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.002432527020573616,
+            "running_var_l2": 0.00202003656886518
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00017176559776999056,
+            "running_var_l2": 5.7021283282665536e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00024714655592106283,
+            "running_var_l2": 0.0004057633050251752
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0002625063352752477,
+            "running_var_l2": 0.0002585746697150171
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0013369893422350287,
+            "running_var_l2": 0.0023945102002471685
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00041651242645457387,
+            "running_var_l2": 0.0001534645853098482
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0005715042934753001,
+            "running_var_l2": 0.0021176899317651987
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00019744783639907837,
+            "running_var_l2": 0.00017495450447313488
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0003315190551802516,
+            "running_var_l2": 0.0018642072100192308
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0007947057019919157,
+            "running_var_l2": 0.00024422217393293977
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0008139554411172867,
+            "running_var_l2": 0.004538524895906448
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00021104438928887248,
+            "running_var_l2": 0.00015228120901156217
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0003843581071123481,
+            "running_var_l2": 0.0007120587979443371
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 2.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      }
+    },
+    "gradients": {
+      "E2-E3": {
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "cosine": 1.0000675916671753,
+        "a_norm": 116.31027221679688,
+        "b_norm": 116.31027221679688
+      },
+      "E1-E4": {
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "cosine": 1.0000673532485962,
+        "a_norm": 116.31175231933594,
+        "b_norm": 116.31175231933594
+      },
+      "E2-E1": {
+        "max_absolute_error": 0.0325927734375,
+        "max_relative_error": 2.0,
+        "cosine": 1.0000652074813843,
+        "a_norm": 116.31027221679688,
+        "b_norm": 116.31175231933594
+      }
+    },
+    "updates": {
+      "E2-E3": {
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "cosine": 1.002008318901062,
+        "a_norm": 4.055277347564697,
+        "b_norm": 4.055277347564697
+      },
+      "E1-E4": {
+        "max_absolute_error": 0.0,
+        "max_relative_error": 0.0,
+        "cosine": 1.0018404722213745,
+        "a_norm": 4.066771507263184,
+        "b_norm": 4.066771507263184
+      },
+      "E2-E1": {
+        "max_absolute_error": 0.003333916887640953,
+        "max_relative_error": 2.0,
+        "cosine": 0.9666017889976501,
+        "a_norm": 4.055277347564697,
+        "b_norm": 4.066771507263184
+      }
+    },
+    "bn_state": {
+      "E1-E3": {
+        "changed": 0,
+        "count": 54,
+        "max_abs": 0.0,
+        "changed_examples": []
+      },
+      "E2-E4": {
+        "changed": 0,
+        "count": 54,
+        "max_abs": 0.0,
+        "changed_examples": []
+      }
+    },
+    "non_detect_buffer_state": {
+      "E1-E2": {
+        "changed": 54,
+        "count": 243,
+        "max_abs": 1.0,
+        "changed_examples": [
+          "model.23.cv2.0.0.bn.num_batches_tracked",
+          "model.23.cv2.0.0.bn.running_mean",
+          "model.23.cv2.0.0.bn.running_var",
+          "model.23.cv2.0.1.bn.num_batches_tracked",
+          "model.23.cv2.0.1.bn.running_mean",
+          "model.23.cv2.0.1.bn.running_var",
+          "model.23.cv2.1.0.bn.num_batches_tracked",
+          "model.23.cv2.1.0.bn.running_mean",
+          "model.23.cv2.1.0.bn.running_var",
+          "model.23.cv2.1.1.bn.num_batches_tracked",
+          "model.23.cv2.1.1.bn.running_mean",
+          "model.23.cv2.1.1.bn.running_var"
+        ]
+      },
+      "E2-E4": {
+        "changed": 0,
+        "count": 243,
+        "max_abs": 0.0,
+        "changed_examples": []
+      },
+      "E1-E3": {
+        "changed": 0,
+        "count": 243,
+        "max_abs": 0.0,
+        "changed_examples": []
+      }
+    }
+  },
+  "fp32": {
+    "methods": {
+      "E1": {
+        "loss_items": {
+          "box_loss": 1.9085993766784668,
+          "cls_loss": 1.0358619689941406,
+          "dfl_loss": 1.3137500286102295
+        },
+        "loss_total": 4.258211135864258,
+        "gradient_norm": 111.00871276855469,
+        "post_clip_norm": 10.0,
+        "clip_coefficient": 0.09008301835520131,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0015295111807063222,
+            "running_var_l2": 0.0037732520140707493
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0013718093978241086,
+            "running_var_l2": 0.00694856746122241
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.001771021750755608,
+            "running_var_l2": 0.009438084438443184
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0011441478272899985,
+            "running_var_l2": 0.006206830032169819
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.011978098191320896,
+            "running_var_l2": 0.04044528305530548
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0012409116607159376,
+            "running_var_l2": 0.0010254194494336843
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 8.728192187845707e-05,
+            "running_var_l2": 2.8984546588617377e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0001256661198567599,
+            "running_var_l2": 0.00020616495748981833
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00013335607945919037,
+            "running_var_l2": 0.00013137956557329744
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0006799563416279852,
+            "running_var_l2": 0.001214480260387063
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00021141942124813795,
+            "running_var_l2": 7.801506581017748e-05
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00029056103085167706,
+            "running_var_l2": 0.0010737370466813445
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00010038221080321819,
+            "running_var_l2": 8.887644071364775e-05
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00016763473104219884,
+            "running_var_l2": 0.0009477993007749319
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00040365246240980923,
+            "running_var_l2": 0.00012377856182865798
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00041491136653348804,
+            "running_var_l2": 0.0023026373237371445
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00010728355118772015,
+            "running_var_l2": 7.708986959187314e-05
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 1,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00019421528850216419,
+            "running_var_l2": 0.00036023385473527014
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 1.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      },
+      "E2": {
+        "loss_items": {
+          "box_loss": 1.9085993766784668,
+          "cls_loss": 1.0358619689941406,
+          "dfl_loss": 1.3137500286102295
+        },
+        "loss_total": 4.258211135864258,
+        "gradient_norm": 111.00857543945312,
+        "post_clip_norm": 10.0,
+        "clip_coefficient": 0.09008312979722113,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.003013146575540304,
+            "running_var_l2": 0.007433353457599878
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0027024217415601015,
+            "running_var_l2": 0.0136885866522789
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0034889227245002985,
+            "running_var_l2": 0.018593015149235725
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.002253958722576499,
+            "running_var_l2": 0.012227408587932587
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.02359682321548462,
+            "running_var_l2": 0.07967738807201385
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0024445948656648397,
+            "running_var_l2": 0.0020200791768729687
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00017194483370985836,
+            "running_var_l2": 5.709971082978882e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00024755214690230787,
+            "running_var_l2": 0.0004061470099259168
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0002627063950058073,
+            "running_var_l2": 0.00025881751207634807
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.001339517068117857,
+            "running_var_l2": 0.0023925304412841797
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00041649583727121353,
+            "running_var_l2": 0.0001536900526843965
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0005723963840864599,
+            "running_var_l2": 0.0021152636036276817
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0001977537467610091,
+            "running_var_l2": 0.00017508618475403637
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00033024692675098777,
+            "running_var_l2": 0.0018671760335564613
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0007951955194585025,
+            "running_var_l2": 0.00024384394055232406
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0008173712994903326,
+            "running_var_l2": 0.0045361812226474285
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00021134925191290677,
+            "running_var_l2": 0.00015186778909992427
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00038260570727288723,
+            "running_var_l2": 0.0007096559274941683
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 2.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      },
+      "E3": {
+        "loss_items": {
+          "box_loss": 1.9085993766784668,
+          "cls_loss": 1.0358619689941406,
+          "dfl_loss": 1.3137500286102295
+        },
+        "loss_total": 4.258211135864258,
+        "gradient_norm": 111.00857543945312,
+        "post_clip_norm": 10.0,
+        "clip_coefficient": 0.09008312979722113,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0015295111807063222,
+            "running_var_l2": 0.0037732520140707493
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0013718093978241086,
+            "running_var_l2": 0.00694856746122241
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.001771021750755608,
+            "running_var_l2": 0.009438084438443184
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0011441478272899985,
+            "running_var_l2": 0.006206830032169819
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.011978098191320896,
+            "running_var_l2": 0.04044528305530548
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0012409116607159376,
+            "running_var_l2": 0.0010254194494336843
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 8.728192187845707e-05,
+            "running_var_l2": 2.8984546588617377e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0001256661198567599,
+            "running_var_l2": 0.00020616495748981833
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00013335607945919037,
+            "running_var_l2": 0.00013137956557329744
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.0006799563416279852,
+            "running_var_l2": 0.001214480260387063
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00021141942124813795,
+            "running_var_l2": 7.801506581017748e-05
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00029056103085167706,
+            "running_var_l2": 0.0010737370466813445
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00010038221080321819,
+            "running_var_l2": 8.887644071364775e-05
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00016763473104219884,
+            "running_var_l2": 0.0009477993007749319
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00040365246240980923,
+            "running_var_l2": 0.00012377856182865798
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00041491136653348804,
+            "running_var_l2": 0.0023026373237371445
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00010728355118772015,
+            "running_var_l2": 7.708986959187314e-05
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 1,
+            "running_mean_l2": 0.00019421528850216419,
+            "running_var_l2": 0.00036023385473527014
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 1.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      },
+      "E4": {
+        "loss_items": {
+          "box_loss": 1.9085993766784668,
+          "cls_loss": 1.0358619689941406,
+          "dfl_loss": 1.3137500286102295
+        },
+        "loss_total": 4.258211135864258,
+        "gradient_norm": 111.00870513916016,
+        "post_clip_norm": 10.0,
+        "clip_coefficient": 0.0900830245464174,
+        "bn_layers": {
+          "model.23.cv2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.003013146575540304,
+            "running_var_l2": 0.007433353457599878
+          },
+          "model.23.cv2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0027024217415601015,
+            "running_var_l2": 0.0136885866522789
+          },
+          "model.23.cv2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0034889227245002985,
+            "running_var_l2": 0.018593015149235725
+          },
+          "model.23.cv2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.002253958722576499,
+            "running_var_l2": 0.012227408587932587
+          },
+          "model.23.cv2.2.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.02359682321548462,
+            "running_var_l2": 0.07967738807201385
+          },
+          "model.23.cv2.2.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0024445948656648397,
+            "running_var_l2": 0.0020200791768729687
+          },
+          "model.23.cv3.0.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00017194483370985836,
+            "running_var_l2": 5.709971082978882e-05
+          },
+          "model.23.cv3.0.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00024755214690230787,
+            "running_var_l2": 0.0004061470099259168
+          },
+          "model.23.cv3.0.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0002627063950058073,
+            "running_var_l2": 0.00025881751207634807
+          },
+          "model.23.cv3.0.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.001339517068117857,
+            "running_var_l2": 0.0023925304412841797
+          },
+          "model.23.cv3.1.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00041649583727121353,
+            "running_var_l2": 0.0001536900526843965
+          },
+          "model.23.cv3.1.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0005723963840864599,
+            "running_var_l2": 0.0021152636036276817
+          },
+          "model.23.cv3.1.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0001977537467610091,
+            "running_var_l2": 0.00017508618475403637
+          },
+          "model.23.cv3.1.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00033024692675098777,
+            "running_var_l2": 0.0018671760335564613
+          },
+          "model.23.cv3.2.0.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0007951955194585025,
+            "running_var_l2": 0.00024384394055232406
+          },
+          "model.23.cv3.2.0.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.0008173712994903326,
+            "running_var_l2": 0.0045361812226474285
+          },
+          "model.23.cv3.2.1.0.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00021134925191290677,
+            "running_var_l2": 0.00015186778909992427
+          },
+          "model.23.cv3.2.1.1.bn": {
+            "calls": 2,
+            "momentum": 0.03,
+            "track_running_stats": true,
+            "training": true,
+            "num_batches_delta": 2,
+            "running_mean_l2": 0.00038260570727288723,
+            "running_var_l2": 0.0007096559274941683
+          }
+        },
+        "non_bn_buffers": {
+          "changed": 243,
+          "count": 243,
+          "max_abs": 2.0,
+          "changed_examples": [
+            "model.0.bn.num_batches_tracked",
+            "model.0.bn.running_mean",
+            "model.0.bn.running_var",
+            "model.1.bn.num_batches_tracked",
+            "model.1.bn.running_mean",
+            "model.1.bn.running_var",
+            "model.10.cv1.bn.num_batches_tracked",
+            "model.10.cv1.bn.running_mean",
+            "model.10.cv1.bn.running_var",
+            "model.10.cv2.bn.num_batches_tracked",
+            "model.10.cv2.bn.running_mean",
+            "model.10.cv2.bn.running_var"
+          ]
+        },
+        "parameters_changed_before_optimizer": 0
+      }
+    },
+    "gradients": {
+      "E2-E3": {
+        "max_absolute_error": 4.5299530029296875e-06,
+        "max_relative_error": 0.009973299689590931,
+        "cosine": 1.0000702142715454,
+        "a_norm": 111.00467681884766,
+        "b_norm": 111.00467681884766
+      },
+      "E1-E4": {
+        "max_absolute_error": 4.0531158447265625e-06,
+        "max_relative_error": 0.0013325404142960906,
+        "cosine": 1.0000702142715454,
+        "a_norm": 111.00482177734375,
+        "b_norm": 111.00481414794922
+      },
+      "E2-E1": {
+        "max_absolute_error": 0.000511854887008667,
+        "max_relative_error": 1.9955947399139404,
+        "cosine": 1.0000700950622559,
+        "a_norm": 111.00467681884766,
+        "b_norm": 111.00482177734375
+      }
+    },
+    "updates": {
+      "E2-E3": {
+        "max_absolute_error": 1.087784767150879e-06,
+        "max_relative_error": 0.0007014010334387422,
+        "cosine": 1.0021870136260986,
+        "a_norm": 4.297274112701416,
+        "b_norm": 4.297274112701416
+      },
+      "E1-E4": {
+        "max_absolute_error": 7.450580596923828e-08,
+        "max_relative_error": 5.479354513227008e-05,
+        "cosine": 1.0021862983703613,
+        "a_norm": 4.297274589538574,
+        "b_norm": 4.297274589538574
+      },
+      "E2-E1": {
+        "max_absolute_error": 0.0032750554382801056,
+        "max_relative_error": 1.9962036609649658,
+        "cosine": 1.002185583114624,
+        "a_norm": 4.297274112701416,
+        "b_norm": 4.297274589538574
+      }
+    },
+    "bn_state": {
+      "E1-E3": {
+        "changed": 0,
+        "count": 54,
+        "max_abs": 0.0,
+        "changed_examples": []
+      },
+      "E2-E4": {
+        "changed": 0,
+        "count": 54,
+        "max_abs": 0.0,
+        "changed_examples": []
+      }
+    },
+    "non_detect_buffer_state": {
+      "E1-E2": {
+        "changed": 54,
+        "count": 243,
+        "max_abs": 1.0,
+        "changed_examples": [
+          "model.23.cv2.0.0.bn.num_batches_tracked",
+          "model.23.cv2.0.0.bn.running_mean",
+          "model.23.cv2.0.0.bn.running_var",
+          "model.23.cv2.0.1.bn.num_batches_tracked",
+          "model.23.cv2.0.1.bn.running_mean",
+          "model.23.cv2.0.1.bn.running_var",
+          "model.23.cv2.1.0.bn.num_batches_tracked",
+          "model.23.cv2.1.0.bn.running_mean",
+          "model.23.cv2.1.0.bn.running_var",
+          "model.23.cv2.1.1.bn.num_batches_tracked",
+          "model.23.cv2.1.1.bn.running_mean",
+          "model.23.cv2.1.1.bn.running_var"
+        ]
+      },
+      "E2-E4": {
+        "changed": 0,
+        "count": 243,
+        "max_abs": 0.0,
+        "changed_examples": []
+      },
+      "E1-E3": {
+        "changed": 0,
+        "count": 243,
+        "max_abs": 0.0,
+        "changed_examples": []
+      }
+    }
+  }
+}

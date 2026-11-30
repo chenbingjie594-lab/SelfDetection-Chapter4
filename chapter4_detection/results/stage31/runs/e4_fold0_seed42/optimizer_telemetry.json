@@ -1,0 +1,245 @@
+[
+  {
+    "optimizer_step": 1,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 65536.0,
+    "grad_scaler_after": 32768.0
+  },
+  {
+    "optimizer_step": 2,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 32768.0,
+    "grad_scaler_after": 16384.0
+  },
+  {
+    "optimizer_step": 3,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 16384.0,
+    "grad_scaler_after": 8192.0
+  },
+  {
+    "optimizer_step": 4,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 8192.0,
+    "grad_scaler_after": 4096.0
+  },
+  {
+    "optimizer_step": 5,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 4096.0,
+    "grad_scaler_after": 2048.0
+  },
+  {
+    "optimizer_step": 6,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 2048.0,
+    "grad_scaler_after": 1024.0
+  },
+  {
+    "optimizer_step": 7,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 1024.0,
+    "grad_scaler_after": 512.0
+  },
+  {
+    "optimizer_step": 8,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 512.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 9,
+    "pre_clip_norm": 490.017333984375,
+    "post_clip_norm": 9.999999046325684,
+    "clip_coefficient": 0.02040744130066106,
+    "update_norm": 0.4018685817718506,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 10,
+    "pre_clip_norm": 566.4490356445312,
+    "post_clip_norm": 9.999999046325684,
+    "clip_coefficient": 0.017653838832945863,
+    "update_norm": 0.3563479781150818,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 11,
+    "pre_clip_norm": 626.6668701171875,
+    "post_clip_norm": 9.999999046325684,
+    "clip_coefficient": 0.015957441602382053,
+    "update_norm": 0.41924595832824707,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 12,
+    "pre_clip_norm": 766.5321655273438,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.013045766944528192,
+    "update_norm": 0.4833790957927704,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 13,
+    "pre_clip_norm": 919.2020874023438,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.01087900052248674,
+    "update_norm": 0.6200271844863892,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 14,
+    "pre_clip_norm": 1084.605224609375,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.009219944514264713,
+    "update_norm": 0.6247700452804565,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 15,
+    "pre_clip_norm": 1865.3692626953125,
+    "post_clip_norm": 9.999999046325684,
+    "clip_coefficient": 0.005360868860994264,
+    "update_norm": 0.7462753057479858,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 16,
+    "pre_clip_norm": 2005.903076171875,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.0049852857367859525,
+    "update_norm": 0.9211401343345642,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 256.0
+  },
+  {
+    "optimizer_step": 17,
+    "pre_clip_norm": NaN,
+    "post_clip_norm": NaN,
+    "clip_coefficient": 1.0,
+    "update_norm": 0.0,
+    "grad_scaler_before": 256.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 18,
+    "pre_clip_norm": 2120.98828125,
+    "post_clip_norm": 9.999999046325684,
+    "clip_coefficient": 0.00471478323745935,
+    "update_norm": 1.1617017984390259,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 19,
+    "pre_clip_norm": 3256.7333984375,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.003070561441021605,
+    "update_norm": 1.0442447662353516,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 20,
+    "pre_clip_norm": 2672.741455078125,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.0037414767437601707,
+    "update_norm": 0.8526099324226379,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 21,
+    "pre_clip_norm": 2181.669921875,
+    "post_clip_norm": 9.999999046325684,
+    "clip_coefficient": 0.0045836448012364864,
+    "update_norm": 0.6578546762466431,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 22,
+    "pre_clip_norm": 2446.0087890625,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.004088292748835331,
+    "update_norm": 0.6227196455001831,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 23,
+    "pre_clip_norm": 2263.259765625,
+    "post_clip_norm": 10.000000953674316,
+    "clip_coefficient": 0.004418405764757671,
+    "update_norm": 0.47463035583496094,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 24,
+    "pre_clip_norm": 2449.01904296875,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.00408326755344235,
+    "update_norm": 0.3320573568344116,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 25,
+    "pre_clip_norm": 1835.5347900390625,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.005448003518549046,
+    "update_norm": 0.37427735328674316,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 26,
+    "pre_clip_norm": 1804.52587890625,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.005541621825074366,
+    "update_norm": 0.2397814393043518,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  },
+  {
+    "optimizer_step": 27,
+    "pre_clip_norm": 1586.4930419921875,
+    "post_clip_norm": 10.0,
+    "clip_coefficient": 0.006303210747864114,
+    "update_norm": 0.12300815433263779,
+    "grad_scaler_before": 128.0,
+    "grad_scaler_after": 128.0
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "diagnostic_only": true,
+  "sources": {
+    "e1": {
+      "path": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage30/runs/z1_fold0_seed42/weights/last.pt",
+      "sha256": "b700b8d32652b90dc38ad11bcff177824be20addf91a4d93309c5e41dabc7bbb"
+    },
+    "e2": {
+      "path": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage29/runs/z0_fold0_seed42/weights/last.pt",
+      "sha256": "01f570192078c839880bcab54d78c9ec6dda87d6811e3f05cdadb7af0dd2c382"
+    }
+  },
+  "combinations": {
+    "params_e1_bn_e1": {
+      "learned_parameters_from": "e1",
+      "bn_affine_from": "e1",
+      "bn_running_stats_from": "e1",
+      "bn_layers": 81,
+      "changed_buffers": 0,
+      "path": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage31/bn_swaps/params_e1_bn_e1.pt",
+      "sha256": "2fcbed566b80954175931e0299090e92530d1af32e325d19d78aa714f876ea26"
+    },
+    "params_e1_bn_e2": {
+      "learned_parameters_from": "e1",
+      "bn_affine_from": "e1",
+      "bn_running_stats_from": "e2",
+      "bn_layers": 81,
+      "changed_buffers": 162,
+      "path": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage31/bn_swaps/params_e1_bn_e2.pt",
+      "sha256": "f4292edb968eaf2af7a35fef2482db4c4e9fa03bebf93762c47090edca13d7ef"
+    },
+    "params_e2_bn_e1": {
+      "learned_parameters_from": "e2",
+      "bn_affine_from": "e2",
+      "bn_running_stats_from": "e1",
+      "bn_layers": 81,
+      "changed_buffers": 162,
+      "path": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage31/bn_swaps/params_e2_bn_e1.pt",
+      "sha256": "8c16e86f20920441adc828dce1ab14c97217956688239cd2ada1b1fe25b9f370"
+    },
+    "params_e2_bn_e2": {
+      "learned_parameters_from": "e2",
+      "bn_affine_from": "e2",
+      "bn_running_stats_from": "e2",
+      "bn_layers": 81,
+      "changed_buffers": 0,
+      "path": "/mnt/sda/cbj/SelfDetection-main/chapter4_detection/results/stage31/bn_swaps/params_e2_bn_e2.pt",
+      "sha256": "bb0d3b78156f3db9be3182ef31ed2ec9a4dd20a9e88600d48ed00ec71e3cc491"
+    }
+  }
+}
